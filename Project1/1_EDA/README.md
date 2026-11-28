@@ -46,11 +46,12 @@ For quick perusal of the project,review below:
 
 ## Key Insights
 -Languages: SQL followed by Python are the most demanded skills for full-time data engineers in the UK,with 19200 and 18365 job postings respectively.
+
 -Databases: PostgreSQL, DynamoDB, and MySQL are the highest paying skills for full-time data engineers in the UK, with a median salary of £171,500.
+
 -High salary does not always correlate with job demand.
+
 -Across all skills,Python and SQL still appears to be the most optimal,balancing skill and job demand.These are followed by Snowflake and Scala.
 
-## SQL Skills Applied
-come back to this (5h26 minutes into the video)....gybjnjknlnk
 
 
