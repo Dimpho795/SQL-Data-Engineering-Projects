@@ -41,7 +41,7 @@ The project analysis is done on a datawarehouse built with a star schema design.
 ## Analysis Overview
 
 ## Query Structure
-For quick perusal of the project,review below:
+Review below:
 1. [Top 10 Demanded Skills Query](01_top_demanded_skills.sql) -- Identitifies top 10 skills in demand for data engineer roles in UK.
 2. [Top 20 Paying Skills Query](02_top_paying_skills.sql)     -- Identifies the top 20 skills with the highest salary and a specific demand threshold.
 3. [Optimal Skills Query](03_optimal_skills.sql)              -- Calculates an optimal score of job demand and salary to highlight the most rewarding skills.
