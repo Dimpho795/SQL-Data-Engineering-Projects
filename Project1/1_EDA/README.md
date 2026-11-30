@@ -6,7 +6,9 @@ This SQL project analyses the Data Engineer job market in the UK. Through this p
 
 ## Executive Summary
 -**Project scope** The project consists of 3 queries built to analyse the data engineer job market.
+
 -**Data modeling** The final data model was built with multi-table joins across a fact and dimensions table,suitable for analysis.
+
 -**Analytics applied** Aggregations,filtering,ordering/sorting for to specific context such as country,job demand and salary specifications.
 
 For quick perusal of the project,review below:
